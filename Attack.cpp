@@ -6,60 +6,60 @@ attack::attack(PlayerFighter& F) : fighter(F) {
     damage = 0;
 }
 
-void attack::leftH() {
+CombatType attack::leftH() {
     reset();
 
     std::cout << "Left Hook!" << std::endl;
     if(fighter.useStamina(10)){
-        fighter.useStamina(10);
         damage = 10;
         type = CombatType::LeftHook;
     }
     else {
         std::cout << "Not enough stamina to attack!" << std::endl;
     }
+    return type;
 }
 
-void attack::rightH() {
+CombatType attack::rightH() {
     reset();
 
     std::cout << "Right Hook!" << std::endl;
     if(fighter.useStamina(10)){
-        fighter.useStamina(10);
         damage = 10;
         type = CombatType::RightHook;
     }
     else {
         std::cout << "Not enough stamina to attack!" << std::endl;
     }
+    return type;
 }
 
-void attack::uppcut() {
+CombatType attack::uppcut() {
     reset();
 
     std::cout << "Uppercut!" << std::endl;
     if(fighter.useStamina(20)){
-        fighter.useStamina(20);
         damage = 20;
         type = CombatType::Uppercut;
     }
     else {
         std::cout << "Not enough stamina to attack!" << std::endl;
     }
+    return type;
 }
 
-void attack::jab() {
+CombatType attack::jab() {
     reset();
 
     std::cout << "Jab!" << std::endl;
     if(fighter.useStamina(5)){
-        fighter.useStamina(5);
         damage = 5;
         type = CombatType::Jab;
     }
     else {
         std::cout << "Not enough stamina to attack!" << std::endl;
     }
+    return type;
 }
 
 CombatType attack::getType() const {
