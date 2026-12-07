@@ -90,3 +90,15 @@ ipch/
 *.suo
 *.VC.db
 *.VC.opendb
+
+# Build output
+build/
+main
+main-debug
+combat-test
+*.o
+*.d
+*.dSYM/
+
+# Keep our hand-written Makefile (the template above ignores generated ones)
+!/Makefile

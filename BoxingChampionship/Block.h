@@ -4,16 +4,16 @@
 
 class block {
 private:
-    PlayerFighter& fighter;
+    Fighter& fighter;
     CombatType type;
 
 public:
-    block(PlayerFighter& F);
+    block(Fighter& F);
 
-    void blockLeftH();
-    void blockRightH();
-    void blockUppcut();
-    void blockJab();
+    CombatType blockLeftH();
+    CombatType blockRightH();
+    CombatType blockUppcut();
+    CombatType blockJab();
 
     CombatType getType() const;
 

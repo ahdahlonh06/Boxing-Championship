@@ -1,5 +1,5 @@
 #include <iostream>
-#include "Fighter.h"
+#include "PlayerFighter.h"
 #include "Attack.h"
 #include "Block.h"
 

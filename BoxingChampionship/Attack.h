@@ -5,17 +5,17 @@
 
 class attack {
 private:
-    PlayerFighter& fighter;
+    Fighter& fighter;
     CombatType type;
     int damage;
 
 public:
-    attack(PlayerFighter& F);
+    attack(Fighter& F);
 
-    void rightH();
-    void leftH();
-    void uppcut();
-    void jab();
+    CombatType rightH();
+    CombatType leftH();
+    CombatType uppcut();
+    CombatType jab();
 
     CombatType getType() const;
     int getDamage() const;

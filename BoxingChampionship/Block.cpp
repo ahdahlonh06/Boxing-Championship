@@ -1,7 +1,7 @@
 #include "Block.h"
 #include <iostream>
 
-block::block(PlayerFighter& F) : fighter(F) {
+block::block(Fighter& F) : fighter(F) {
     type = CombatType::None;
 }
 

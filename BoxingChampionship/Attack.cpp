@@ -1,7 +1,7 @@
 #include "Attack.h"
 #include <iostream>
 
-attack::attack(PlayerFighter& F) : fighter(F) {
+attack::attack(Fighter& F) : fighter(F) {
     type = CombatType::None;
     damage = 0;
 }
