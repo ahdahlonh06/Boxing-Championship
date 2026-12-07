@@ -54,3 +54,12 @@ void Fighter::displayStats() const {
     std::cout << "Health: " << health << "/100\n";
     std::cout << "Stamina: " << stamina << "/100\n";
 }
+
+bool Fighter::isKnockedOut() const {
+    return health <= 0;
+}
+
+void Fighter::restore() {
+    health = 100;
+    stamina = 100;
+}

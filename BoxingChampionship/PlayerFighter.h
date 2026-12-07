@@ -3,8 +3,8 @@
 
 class PlayerFighter : public Fighter {
 public:
-    PlayerFighter(const std::string& name)
-        : Fighter(name) {
+    PlayerFighter(const std::string& playerName)
+        : Fighter(playerName) {
     }
 
     void showPlayerInfo() const {
@@ -15,4 +15,7 @@ public:
         return "Human Player";
     }
 
+    //Attack and block menus
+    CombatType chooseAttack(const Fighter& opponent) override;
+    CombatType chooseBlock(const Fighter& opponent) override;
 };

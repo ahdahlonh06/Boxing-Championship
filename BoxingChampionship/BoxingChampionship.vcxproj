@@ -139,12 +139,28 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Attack.cpp" />
+    <ClCompile Include="Block.cpp" />
     <ClCompile Include="BoxingChampionship.cpp" />
+    <ClCompile Include="Championship.cpp" />
+    <ClCompile Include="Fight.cpp" />
     <ClCompile Include="Fighter.cpp" />
+    <ClCompile Include="Graphics.cpp" />
+    <ClCompile Include="NPCFighter.cpp" />
+    <ClCompile Include="PlayerFighter.cpp" />
+    <ClCompile Include="Utils.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Attack.h" />
+    <ClInclude Include="Block.h" />
+    <ClInclude Include="Championship.h" />
+    <ClInclude Include="Combat.h" />
+    <ClInclude Include="Fight.h" />
     <ClInclude Include="Fighter.h" />
+    <ClInclude Include="Graphics.h" />
+    <ClInclude Include="NPCFighter.h" />
     <ClInclude Include="PlayerFighter.h" />
+    <ClInclude Include="Utils.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
